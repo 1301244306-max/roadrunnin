@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CashEats - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with logo and cart -->
+    <header>
+        <div class="header-container">
+            <h1 class="logo">CashEats</h1>
+            <div class="cart-icon">
+                <span class="cart-symbol">🛒</span>
+                <span class="cart-count">3</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main restaurant grid -->
+    <main class="main-content">
+        <h2 class="section-title">Choose Your Restaurant</h2>
+        
+        <div class="restaurant-grid">
+            <!-- Restaurant 1 -->
+            <div class="restaurant-card">
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400" alt="McDonald's" class="restaurant-image">
+                <div class="restaurant-info">
+                    <h3>McDonald's</h3>
+                    <p class="delivery-time">25-35 min • $2.99 delivery</p>
+                    <div class="rating">⭐ 4.2 (500+ reviews)</div>
+                </div>
+            </div>
+
+            <!-- Restaurant 2 -->
+<div class="restaurant-card">
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza Palace" class="restaurant-image">
+    <div class="restaurant-info">
+        <h3>Pizza Palace</h3>
+        <p class="delivery-time">20-30 min • $1.99 delivery</p>
+        <div class="rating">⭐ 4.5 (800+ reviews)</div>
+    </div>
+</div>
+
+
+            <!-- Restaurant 3 -->
+            <div class="restaurant-card">
+                <img src="https://images.unsplash.com/photo-1627662168223-7df99068099a?w=400" alt="Burger Junction" class="restaurant-image">
+                <div class="restaurant-info">
+                    <h3>Burger Junction</h3>
+                    <p class="delivery-time">15-25 min • $2.49 delivery</p>
+                    <div class="rating">⭐ 4.3 (350+ reviews)</div>
+                </div>
+            </div>
+
+            <!-- Restaurant 4 -->
+            <div class="restaurant-card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400" alt="Taco Fiesta" class="restaurant-image">
+                <div class="restaurant-info">
+                    <h3>Taco Fiesta</h3>
+                    <p class="delivery-time">20-30 min • $2.99 delivery</p>
+                    <div class="rating">⭐ 4.4 (600+ reviews)</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Cart Sidebar (hidden by default) -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-cart">✕</button>
+        </div>
+        
+        <div class="cart-items">
+            <div class="cart-item">
+                <span class="item-name">Big Mac Meal</span>
+                <span class="item-price">$8.99</span>
+            </div>
+            <div class="cart-item">
+                <span class="item-name">Chicken Nuggets</span>
+                <span class="item-price">$4.99</span>
+            </div>
+            <div class="cart-item">
+                <span class="item-name">Large Fries</span>
+                <span class="item-price">$2.99</span>
+            </div>
+        </div>
+
+        <div class="order-summary">
+            <div class="summary-line">
+                <span>Subtotal:</span>
+                <span>$16.97</span>
+            </div>
+            <div class="summary-line">
+                <span>Delivery Fee:</span>
+                <span>$2.99</span>
+            </div>
+            <div class="summary-line tip-required">
+                <span>Tip (minimum $5.00):</span>
+                <span>$5.00</span>
+            </div>
+            <div class="summary-line total">
+                <span>Total:</span>
+                <span>$24.96</span>
+            </div>
+        </div>
+
+        <div class="customer-info">
+            <h4>Delivery Information</h4>
+            <input type="text" placeholder="Full Name" class="info-input">
+            <input type="text" placeholder="Street Address" class="info-input">
+            <input type="tel" placeholder="Phone Number" class="info-input">
+        </div>
+
+        <button class="checkout-btn">Place Order (Cash on Delivery)</button>
+    </div>
+
+    <!-- Overlay for cart -->
+    <div class="cart-overlay"></div>
+</body>
+</html>
